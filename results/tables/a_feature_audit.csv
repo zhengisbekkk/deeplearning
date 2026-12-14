@@ -1,0 +1,85 @@
+feature,type,status,reason,nan,inf,n_unique,top_value_share,auc_attack_vs_benign,auc_capture_file_benign
+Flow ID,identifier,dropped,"Text id built from IPs, ports and protocol. It identifies one session.",,,,,,
+Source IP,identifier,dropped,Attacker IP is almost always the same (see table 4.1). The model could learn the address.,,,,,,
+Source Port,identifier,dropped,Random client port. It has no behavior meaning and can identify a session.,,,,,,
+Destination IP,identifier,dropped,Victim host address. It can work as a shortcut.,,,,,,
+Destination Port,identifier,dropped,"Service port (21, 22, 80) would work as a shortcut for the attack type. The assignment asks to drop ports.",,,,,,
+Timestamp,identifier,dropped,Used only to sort the flows and to build the time blocks. Not a model input.,,,,,,
+Protocol,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,3.0,0.64632,0.7389,0.5193
+Flow Duration,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1012061.0,0.03186,0.7975,0.5232
+Total Fwd Packets,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1432.0,0.37908,0.7321,0.5087
+Total Backward Packets,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1747.0,0.28047,0.6311,0.5176
+Total Length of Fwd Packets,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,17928.0,0.15868,0.5017,0.5116
+Total Length of Bwd Packets,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,64698.0,0.25002,0.7331,0.5196
+Fwd Packet Length Max,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,5279.0,0.15868,0.504,0.5129
+Fwd Packet Length Min,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,384.0,0.46533,0.7532,0.5181
+Fwd Packet Length Mean,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,85557.0,0.15868,0.536,0.5161
+Fwd Packet Length Std,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,241199.0,0.65378,0.6902,0.516
+Bwd Packet Length Max,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,4838.0,0.25002,0.7614,0.5216
+Bwd Packet Length Min,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,583.0,0.50795,0.7852,0.5182
+Bwd Packet Length Mean,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,133411.0,0.25002,0.7571,0.5202
+Bwd Packet Length Std,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,234225.0,0.71589,0.8375,0.51
+Flow Bytes/s,flow feature,kept,Flow feature. No single-feature leak found.,1358.0,1509.0,1527321.0,0.12568,0.6618,0.5284
+Flow Packets/s,flow feature,kept,Flow feature. No single-feature leak found.,0.0,2867.0,1165225.0,0.03159,0.82,0.5239
+Flow IAT Mean,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1139151.0,0.03164,0.816,0.5237
+Flow IAT Std,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,999578.0,0.35267,0.8439,0.5225
+Flow IAT Max,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,579137.0,0.03407,0.8323,0.5246
+Flow IAT Min,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,136019.0,0.22137,0.639,0.5168
+Fwd IAT Total,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,491588.0,0.25149,0.8094,0.508
+Fwd IAT Mean,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,728830.0,0.25149,0.8361,0.5075
+Fwd IAT Std,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,679079.0,0.62747,0.8495,0.5096
+Fwd IAT Max,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,436099.0,0.25149,0.8436,0.5073
+Fwd IAT Min,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,109897.0,0.26278,0.5454,0.5119
+Bwd IAT Total,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,413948.0,0.4414,0.6586,0.5185
+Bwd IAT Mean,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,663927.0,0.4414,0.6706,0.5197
+Bwd IAT Std,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,700222.0,0.71332,0.7251,0.5231
+Bwd IAT Max,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,367233.0,0.4414,0.6739,0.5202
+Bwd IAT Min,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,65796.0,0.44505,0.6361,0.5028
+Fwd PSH Flags,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,2.0,0.95355,0.5156,0.5038
+Bwd PSH Flags,flow feature,dropped,Constant column (one value in all rows).,0.0,0.0,1.0,1.0,,
+Fwd URG Flags,flow feature,kept,Near-constant (flagged). Rare values may mark rare attacks.,0.0,0.0,2.0,0.99989,0.5,0.5001
+Bwd URG Flags,flow feature,dropped,Constant column (one value in all rows).,0.0,0.0,1.0,1.0,,
+Fwd Header Length,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,3768.0,0.1938,0.7396,0.5139
+Bwd Header Length,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,3944.0,0.16141,0.6472,0.5167
+Fwd Packets/s,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1145875.0,0.03056,0.8187,0.526
+Bwd Packets/s,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1038547.0,0.1606,0.7865,0.5179
+Min Packet Length,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,215.0,0.47479,0.756,0.5223
+Max Packet Length,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,5708.0,0.18203,0.7724,0.5141
+Packet Length Mean,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,194339.0,0.12616,0.7652,0.5147
+Packet Length Std,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,396472.0,0.2519,0.7725,0.5144
+Packet Length Variance,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,395922.0,0.2519,0.7725,0.5144
+FIN Flag Count,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,2.0,0.96462,0.5846,0.5013
+SYN Flag Count,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,2.0,0.95355,0.5156,0.5038
+RST Flag Count,flow feature,kept,Near-constant (flagged). Rare values may mark rare attacks.,0.0,0.0,2.0,0.99976,0.5002,0.5002
+PSH Flag Count,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,2.0,0.70193,0.5136,0.51
+ACK Flag Count,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,2.0,0.68416,0.6407,0.5197
+URG Flag Count,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,2.0,0.90518,0.549,0.5213
+CWE Flag Count,flow feature,kept,Near-constant (flagged). Rare values may mark rare attacks.,0.0,0.0,2.0,0.99989,0.5,0.5001
+ECE Flag Count,flow feature,kept,Near-constant (flagged). Rare values may mark rare attacks.,0.0,0.0,2.0,0.99976,0.5002,0.5002
+Down/Up Ratio,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,31.0,0.6024,0.5893,0.5182
+Average Packet Size,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,191898.0,0.12616,0.7611,0.5139
+Avg Fwd Segment Size,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,85557.0,0.15868,0.536,0.5161
+Avg Bwd Segment Size,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,133411.0,0.25002,0.7571,0.5202
+Fwd Header Length.1,flow feature,dropped,Exact copy of another column.,0.0,0.0,3768.0,0.1938,,
+Fwd Avg Bytes/Bulk,flow feature,dropped,Constant column (one value in all rows).,0.0,0.0,1.0,1.0,,
+Fwd Avg Packets/Bulk,flow feature,dropped,Constant column (one value in all rows).,0.0,0.0,1.0,1.0,,
+Fwd Avg Bulk Rate,flow feature,dropped,Constant column (one value in all rows).,0.0,0.0,1.0,1.0,,
+Bwd Avg Bytes/Bulk,flow feature,dropped,Constant column (one value in all rows).,0.0,0.0,1.0,1.0,,
+Bwd Avg Packets/Bulk,flow feature,dropped,Constant column (one value in all rows).,0.0,0.0,1.0,1.0,,
+Bwd Avg Bulk Rate,flow feature,dropped,Constant column (one value in all rows).,0.0,0.0,1.0,1.0,,
+Subflow Fwd Packets,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1432.0,0.37908,0.7321,0.5087
+Subflow Fwd Bytes,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,17928.0,0.15868,0.5017,0.5116
+Subflow Bwd Packets,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1747.0,0.28047,0.6311,0.5176
+Subflow Bwd Bytes,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,64737.0,0.25002,0.7331,0.5196
+Init_Win_bytes_forward,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,12151.0,0.35368,0.6366,0.5146
+Init_Win_bytes_backward,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,13112.0,0.50925,0.6542,0.5155
+act_data_pkt_fwd,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,1093.0,0.3579,0.646,0.5135
+min_seg_size_forward,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,27.0,0.4894,0.5592,0.5249
+Active Mean,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,325795.0,0.80259,0.6633,0.5118
+Active Std,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,201882.0,0.92739,0.5489,0.5059
+Active Max,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,299565.0,0.80259,0.6627,0.5117
+Active Min,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,175670.0,0.80259,0.6636,0.5122
+Idle Mean,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,197146.0,0.7996,0.7553,0.5129
+Idle Std,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,196816.0,0.91902,0.5204,0.5043
+Idle Max,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,148873.0,0.7996,0.7562,0.5129
+Idle Min,flow feature,kept,Flow feature. No single-feature leak found.,0.0,0.0,223576.0,0.7996,0.7527,0.5127

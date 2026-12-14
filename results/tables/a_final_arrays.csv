@@ -1,0 +1,5 @@
+split,rows,features,attack_rate_%
+train,1504470,69,15.78
+val,354994,69,19.77
+test,303469,69,8.86
+shift,119569,69,1.64

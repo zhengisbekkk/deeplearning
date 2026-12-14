@@ -1,0 +1,70 @@
+,ks_train_vs_val,ks_train_vs_test,ks_train_vs_shift
+Protocol,0.043,0.037,0.08
+Flow Duration,0.093,0.102,0.117
+Total Fwd Packets,0.057,0.078,0.1
+Total Backward Packets,0.053,0.074,0.106
+Total Length of Fwd Packets,0.137,0.1,0.095
+Total Length of Bwd Packets,0.1,0.077,0.116
+Fwd Packet Length Max,0.153,0.111,0.102
+Fwd Packet Length Min,0.041,0.081,0.118
+Fwd Packet Length Mean,0.153,0.072,0.066
+Fwd Packet Length Std,0.113,0.107,0.104
+Bwd Packet Length Max,0.066,0.074,0.119
+Bwd Packet Length Min,0.044,0.063,0.127
+Bwd Packet Length Mean,0.083,0.073,0.122
+Bwd Packet Length Std,0.045,0.072,0.123
+Flow Bytes/s,0.055,0.091,0.106
+Flow Packets/s,0.067,0.094,0.108
+Flow IAT Mean,0.066,0.092,0.109
+Flow IAT Std,0.084,0.099,0.112
+Flow IAT Max,0.09,0.101,0.114
+Flow IAT Min,0.021,0.035,0.064
+Fwd IAT Total,0.093,0.102,0.105
+Fwd IAT Mean,0.073,0.093,0.106
+Fwd IAT Std,0.075,0.094,0.102
+Fwd IAT Max,0.088,0.101,0.109
+Fwd IAT Min,0.032,0.038,0.031
+Bwd IAT Total,0.039,0.059,0.109
+Bwd IAT Mean,0.039,0.059,0.109
+Bwd IAT Std,0.037,0.056,0.106
+Bwd IAT Max,0.035,0.059,0.109
+Bwd IAT Min,0.053,0.042,0.055
+Fwd PSH Flags,0.004,0.006,0.002
+Fwd URG Flags,0.0,0.0,0.0
+Fwd Header Length,0.086,0.096,0.102
+Bwd Header Length,0.113,0.111,0.111
+Fwd Packets/s,0.07,0.091,0.107
+Bwd Packets/s,0.038,0.077,0.103
+Min Packet Length,0.043,0.087,0.127
+Max Packet Length,0.067,0.073,0.125
+Packet Length Mean,0.065,0.072,0.126
+Packet Length Std,0.062,0.073,0.127
+Packet Length Variance,0.062,0.073,0.127
+FIN Flag Count,0.038,0.039,0.041
+SYN Flag Count,0.004,0.006,0.002
+RST Flag Count,0.0,0.0,0.0
+PSH Flag Count,0.045,0.026,0.011
+ACK Flag Count,0.037,0.023,0.049
+URG Flag Count,0.03,0.016,0.012
+CWE Flag Count,0.0,0.0,0.0
+ECE Flag Count,0.0,0.0,0.0
+Down/Up Ratio,0.039,0.032,0.04
+Average Packet Size,0.065,0.072,0.126
+Avg Fwd Segment Size,0.153,0.072,0.066
+Avg Bwd Segment Size,0.083,0.073,0.122
+Subflow Fwd Packets,0.057,0.078,0.1
+Subflow Fwd Bytes,0.137,0.1,0.095
+Subflow Bwd Packets,0.053,0.074,0.106
+Subflow Bwd Bytes,0.1,0.077,0.116
+Init_Win_bytes_forward,0.095,0.037,0.08
+Init_Win_bytes_backward,0.104,0.114,0.096
+act_data_pkt_fwd,0.087,0.019,0.033
+min_seg_size_forward,0.11,0.063,0.037
+Active Mean,0.028,0.068,0.083
+Active Std,0.016,0.002,0.025
+Active Max,0.028,0.068,0.083
+Active Min,0.028,0.068,0.083
+Idle Mean,0.088,0.096,0.108
+Idle Std,0.013,0.008,0.02
+Idle Max,0.09,0.101,0.111
+Idle Min,0.088,0.096,0.104

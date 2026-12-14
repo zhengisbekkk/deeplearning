@@ -1,0 +1,16 @@
+label,Mon,Tue,Wed,Thu-AM,Thu-PM,Fri-AM,Fri-PortScan,Fri-DDoS,TOTAL
+BENIGN,529918,432074,440031,168186,288566,189067,127537,97718,2273097
+DoS Hulk,0,0,231073,0,0,0,0,0,231073
+PortScan,0,0,0,0,0,0,158930,0,158930
+DDoS,0,0,0,0,0,0,0,128027,128027
+DoS GoldenEye,0,0,10293,0,0,0,0,0,10293
+FTP-Patator,0,7938,0,0,0,0,0,0,7938
+SSH-Patator,0,5897,0,0,0,0,0,0,5897
+DoS slowloris,0,0,5796,0,0,0,0,0,5796
+DoS Slowhttptest,0,0,5499,0,0,0,0,0,5499
+Bot,0,0,0,0,0,1966,0,0,1966
+Web Attack - Brute Force,0,0,0,1507,0,0,0,0,1507
+Web Attack - XSS,0,0,0,652,0,0,0,0,652
+Infiltration,0,0,0,0,36,0,0,0,36
+Web Attack - Sql Injection,0,0,0,21,0,0,0,0,21
+Heartbleed,0,0,11,0,0,0,0,0,11

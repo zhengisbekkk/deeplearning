@@ -1,0 +1,14 @@
+check,value
+rows in csv files,3119345
+fully empty rows removed,288602
+rows used,2830743
+flow features (before drops),78
+NaN values,1358
+Inf values,4376
+rows with NaN or Inf,2867
+constant columns,8
+near-constant columns,4
+repeated columns,1
+duplicate records (all columns),203
+duplicate records (features + label),548241
+rows in groups with conflicting labels,5371
