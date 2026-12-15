@@ -1,4 +1,5 @@
 # Deep Learning in Cybersecurity, Assignment 1
+# Zhengisbek Mansur
 
 Intrusion detection on the CIC-IDS2017 network flow dataset. We build a leak-free data pipeline, compare a PyTorch MLP with Logistic Regression and a tree model, and test all models under a distribution shift.
 
