@@ -1,0 +1,11 @@
+,coefficient
+Fwd Header Length,20.817591766762924
+Protocol,-15.694303715980901
+Init_Win_bytes_forward,-8.360670640913499
+Total Fwd Packets,-8.213946837047876
+Subflow Fwd Packets,-8.213946837047876
+Max Packet Length,6.00885601194721
+Packet Length Variance,-5.833945264926799
+Bwd IAT Max,-5.71377361536363
+Bwd Packet Length Max,5.333172835690338
+Flow IAT Std,5.096686047954535

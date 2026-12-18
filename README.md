@@ -14,6 +14,7 @@ Intrusion detection on the CIC-IDS2017 network flow dataset. We build a leak-fre
 data/raw/            original CSV files (not in git)
 data/processed/      cleaned arrays and cache (not in git)
 notebooks/           one notebook for each part of the assignment
+src/                 shared helper functions (dlc_utils.py: metrics, threshold, timing)
 results/tables/      small CSV tables used in the report
 results/figures/     figures used in the report
 report/              final report
@@ -24,7 +25,7 @@ report/              final report
 | Notebook | Part | Content |
 |---|---|---|
 | `01_audit_and_split.ipynb` | A | Data audit, leakage check, leak-free split, preprocessing |
-| `02_baselines.ipynb` | B | Logistic Regression and tree model (coming next) |
+| `02_baselines.ipynb` | B | Logistic Regression and tree model, tuning, timing |
 | `03_mlp.ipynb` | C | PyTorch MLP, imbalance loss, threshold (coming next) |
 | `04_benchmark_shift_errors.ipynb` | D | Multi-seed table, shift test, error analysis (coming next) |
 
@@ -37,7 +38,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Run notebook 01 first. It needs about 3 GB of free memory. If the computer has less memory, set `MAX_ROWS_PER_FILE` (for example to `100000`) in the first code cell and write this subset in the report.
+Run the notebooks in order. Notebook 02 needs the files that notebook 01 saves in `data/processed`. It needs about 3 GB of free memory. If the computer has less memory, set `MAX_ROWS_PER_FILE` (for example to `100000`) in the first code cell and write this subset in the report.
 
 ## Key settings
 
