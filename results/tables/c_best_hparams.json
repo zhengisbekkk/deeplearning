@@ -1,0 +1,13 @@
+{
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "hidden": 256,
+  "n_blocks": 2,
+  "dropout": 0.2,
+  "batch_size": 2048,
+  "max_epochs": 30,
+  "patience": 5,
+  "seed_of_this_run": 42,
+  "best_epoch": 13,
+  "threshold_rule": "highest recall with FPR <= 0.01 on Validation"
+}

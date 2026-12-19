@@ -1,4 +1,4 @@
-# Deep Learning in Cybersecurity
+# Deep Learning in Cybersecurity, Assignment 1
 
 Intrusion detection on the CIC-IDS2017 network flow dataset. We build a leak-free data pipeline, compare a PyTorch MLP with Logistic Regression and a tree model, and test all models under a distribution shift.
 
@@ -14,7 +14,7 @@ Intrusion detection on the CIC-IDS2017 network flow dataset. We build a leak-fre
 data/raw/            original CSV files (not in git)
 data/processed/      cleaned arrays and cache (not in git)
 notebooks/           one notebook for each part of the assignment
-src/                 shared helper functions (dlc_utils.py: metrics, threshold, timing)
+src/                 shared helper functions (dlc_utils.py: metrics, threshold, timing; mlp.py: network and training loop)
 results/tables/      small CSV tables used in the report
 results/figures/     figures used in the report
 report/              final report
@@ -26,7 +26,7 @@ report/              final report
 |---|---|---|
 | `01_audit_and_split.ipynb` | A | Data audit, leakage check, leak-free split, preprocessing |
 | `02_baselines.ipynb` | B | Logistic Regression and tree model, tuning, timing |
-| `03_mlp.ipynb` | C | PyTorch MLP, imbalance loss, threshold (coming next) |
+| `03_mlp.ipynb` | C | PyTorch MLP, imbalance loss, early stopping, threshold |
 | `04_benchmark_shift_errors.ipynb` | D | Multi-seed table, shift test, error analysis (coming next) |
 
 ## How to run

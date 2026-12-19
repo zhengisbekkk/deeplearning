@@ -1,0 +1,2 @@
+model,train_rows,train_time_s,inference_ms_per_1000_flows,inference_ms_per_1000_flows_device,trainable_parameters,device,settings
+MLP,1504470,78.8,0.973,1.223,151809,mps,"hidden=256, blocks=2, dropout=0.2, lr=0.001, weight_decay=0.01, best epoch 13"

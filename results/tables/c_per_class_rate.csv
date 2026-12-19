@@ -1,0 +1,23 @@
+split,label,flows,alarms,rate,meaning
+val,BENIGN,284810,2748,0.009648537621572277,false alarm rate
+val,DDoS,64592,64575,0.9997368095120138,recall
+val,DoS Slowhttptest,2615,2605,0.9961759082217974,recall
+val,SSH-Patator,1064,948,0.8909774436090225,recall
+val,FTP-Patator,950,950,1.0,recall
+val,Bot,386,267,0.6917098445595855,recall
+val,Web Attack - Brute Force,386,374,0.9689119170984456,recall
+val,Web Attack - XSS,186,177,0.9516129032258065,recall
+val,Infiltration,3,2,0.6666666666666666,recall
+val,Heartbleed,2,2,1.0,recall
+test,BENIGN,276583,2985,0.010792420358445748,false alarm rate
+test,DDoS,23864,23862,0.9999161917532685,recall
+test,DoS Slowhttptest,1121,1075,0.9589652096342551,recall
+test,FTP-Patator,945,936,0.9904761904761905,recall
+test,Bot,511,392,0.7671232876712328,recall
+test,Web Attack - XSS,335,325,0.9701492537313433,recall
+test,SSH-Patator,82,50,0.6097560975609756,recall
+test,Web Attack - Brute Force,13,10,0.7692307692307693,recall
+test,Infiltration,11,10,0.9090909090909091,recall
+test,Heartbleed,4,3,0.75,recall
+shift,BENIGN,117611,2130,0.0181105508838459,false alarm rate
+shift,PortScan,1958,501,0.25587334014300306,recall
