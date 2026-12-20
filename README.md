@@ -27,7 +27,7 @@ report/              final report
 | `01_audit_and_split.ipynb` | A | Data audit, leakage check, leak-free split, preprocessing |
 | `02_baselines.ipynb` | B | Logistic Regression and tree model, tuning, timing |
 | `03_mlp.ipynb` | C | PyTorch MLP, imbalance loss, early stopping, threshold |
-| `04_benchmark_shift_errors.ipynb` | D | Multi-seed table, shift test, error analysis (coming next) |
+| `04_benchmark_shift_errors.ipynb` | D | Multi-seed table, shift test, confusion matrices, error analysis |
 
 ## How to run
 
