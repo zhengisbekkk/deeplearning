@@ -1,0 +1,9 @@
+feature,disagreement,agreement,difference
+Avg Fwd Segment Size,-1.943,0.247,-2.19
+Fwd Packet Length Mean,-1.943,0.247,-2.19
+Bwd IAT Min,-0.356,1.292,-1.648
+Subflow Fwd Bytes,-1.135,0.454,-1.589
+Total Length of Fwd Packets,-1.135,0.454,-1.589
+Bwd Packets/s,1.697,0.195,1.502
+Fwd Packet Length Max,-0.807,0.621,-1.428
+Fwd IAT Min,-0.428,0.754,-1.182

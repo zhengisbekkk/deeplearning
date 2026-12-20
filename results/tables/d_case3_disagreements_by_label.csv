@@ -1,0 +1,10 @@
+label,MLP,tree,total
+BENIGN,2062,1774,3836
+Bot,0,79,79
+DoS Slowhttptest,0,43,43
+SSH-Patator,0,32,32
+Web Attack - XSS,0,9,9
+Web Attack - Brute Force,0,3,3
+DDoS,0,2,2
+Heartbleed,0,1,1
+Infiltration,0,1,1

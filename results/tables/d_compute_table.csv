@@ -1,0 +1,4 @@
+model,train_time_s,inference_ms_per_1000_cpu,inference_ms_per_1000_device,trainable_parameters
+Logistic Regression,12.9 ± 0.0,0.073 ± 0.002,0.073 ± 0.002,70
+HistGradientBoosting,14.8 ± 0.2,3.188 ± 0.089,3.188 ± 0.089,
+MLP,95.3 ± 19.9,0.989 ± 0.012,1.181 ± 0.024,151809

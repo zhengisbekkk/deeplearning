@@ -1,0 +1,7 @@
+model,split,tn,fp,fn,tp
+Logistic Regression,test,274020,2563,1860,25026
+HistGradientBoosting,test,273310,3273,53,26833
+MLP,test,273598,2985,223,26663
+Logistic Regression,shift,116815,796,1511,447
+HistGradientBoosting,shift,115574,2037,958,1000
+MLP,shift,115481,2130,1457,501

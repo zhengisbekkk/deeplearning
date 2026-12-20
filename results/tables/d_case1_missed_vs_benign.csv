@@ -1,0 +1,9 @@
+feature,missed,benign_train,difference
+Avg Fwd Segment Size,-4.053,-0.026,-4.027
+Fwd Packet Length Mean,-4.053,-0.026,-4.027
+Average Packet Size,-2.633,-0.047,-2.587
+Packet Length Mean,-2.349,-0.04,-2.309
+Subflow Fwd Bytes,-2.047,-0.024,-2.023
+Total Length of Fwd Packets,-2.047,-0.024,-2.023
+Bwd Packet Length Mean,-1.782,-0.037,-1.744
+Avg Bwd Segment Size,-1.782,-0.037,-1.744

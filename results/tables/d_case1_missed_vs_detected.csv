@@ -1,0 +1,9 @@
+feature,missed,detected,difference
+Avg Fwd Segment Size,-4.053,0.854,-4.907
+Fwd Packet Length Mean,-4.053,0.854,-4.907
+Total Length of Fwd Packets,-2.047,1.516,-3.563
+Subflow Fwd Bytes,-2.047,1.516,-3.563
+Fwd Packet Length Max,-1.641,1.129,-2.77
+Average Packet Size,-2.633,-0.029,-2.605
+Total Fwd Packets,-0.413,2.077,-2.49
+Subflow Fwd Packets,-0.413,2.077,-2.49

@@ -1,0 +1,6 @@
+block,false_alarms,benign_flows,false_alarm_rate_%
+Mon 10:20,317,15312,2.07
+Mon 10:10,261,10244,2.55
+Thu-PM 15:30,213,10912,1.95
+Thu-PM 15:20,162,11004,1.47
+Fri-AM 10:20,151,17755,0.85
